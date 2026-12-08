@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabinet Dr Alice Vacelet</title>
+<meta name="claude:search" content="Site vitrine d'un cabinet dentaire à Toul, rue Lafayette : soins, équipe, horaires en direct, accès et prise de rendez-vous sur Doctolib. Style intérieur design en bleu Klein, moutarde et rayures, avec une planche anatomique de dent interactive et une galerie photo du cabinet.">
+<meta name="description" content="Cabinet dentaire du Dr Alice Vacelet, 14 rue Lafayette à Toul : soins pour toute la famille, parodontie, prothèses, blanchiment et orthodontie. Rendez-vous sur Doctolib ou au 03 83 63 00 50.">
+<meta name="theme-color" content="#2338b5">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Cabinet dentaire Dr Alice Vacelet, Toul">
+<meta property="og:description" content="Soins dentaires pour toute la famille, 14 rue Lafayette à Toul. Rendez-vous sur Doctolib.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cabinet dentaire Dr Alice Vacelet, Toul">
+<meta name="twitter:image" content="og.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="artifact-thumbnail" href="og.jpg">
+<script>try{const t=localStorage.getItem('vacelet-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Figtree:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE chaleureux, net et graphique : un cabinet de quartier décoré comme un lieu de design, où l'on se sent attendu
+   IDEA l'intérieur du cabinet rue Lafayette : couloir bleu Klein, mur moutarde, anneau ocre peint, rayures marine, suspensions en papier et eucalyptus, et la vieille planche « Les dents » de la salle d'attente
+   PICTURE la salle d'attente dans une arche, posée sur l'anneau ocre et les rayures, avec une suspension qui se balance ; plus loin, une planche anatomique de dent qui s'allume selon le soin choisi
+   COLOUR blanc chaud, bleu Klein #2338b5 dominant (bandes pleines), moutarde #d9a62e en soutien, rose orchidée #d94a8c en accent ; nuit bleu profond #0a0e30
+   TYPE Outfit (lettrage rond du logo) pour les titres, Figtree pour le texte, Caveat pour la touche manuscrite « Rue Lafayette » ; LAYOUT image à gauche, titre à droite, puis bandes pleines alternées */
+:root{color-scheme:light dark;
+--bg:light-dark(#fffdf8,#0a0e30);--surf:light-dark(#fbf3e0,#10154a);--card:light-dark(#ffffff,#141a55);
+--ink:light-dark(#121a52,#f6f0e2);--soft:light-dark(#3b4486,#c9cdf2);--line:light-dark(#eadfc3,#273076);
+--klein:#2338b5;--klein-ink:light-dark(#2338b5,#a9b6ff);--klein-bg:light-dark(#e6e9fb,#1b2266);
+--must:#d9a62e;--must-ink:light-dark(#8a5d00,#f2c457);--must-bg:light-dark(#fbefcc,#2d2510);
+--pink:#d94a8c;--pink-ink:light-dark(#b0306c,#ff9cc8);--pink-bg:light-dark(#fde6f0,#3a1430);
+--ochre:#c27a1a;--navy:#121a52;--cream:#fbf3e2;
+--r-s:10px;--r:20px;--r-l:32px;--r-p:999px;
+--ease:cubic-bezier(.2,.7,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);
+--shadow:0 18px 36px -22px light-dark(rgba(18,26,82,.5),rgba(0,0,0,.9))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip;transition:background-color .3s,color .3s}
+img,svg{max-width:100%;display:block}
+a{color:inherit}strong,b{font-weight:800}
+h1,h2,h3{font-family:Outfit,Figtree,sans-serif;margin:0;text-wrap:balance;line-height:1.05;letter-spacing:-.02em}
+h1{font-size:clamp(40px,5.4vw,68px);font-weight:800}
+h2{font-size:clamp(32px,3.6vw,48px);font-weight:800;margin-bottom:16px}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:0 0 1em;max-width:64ch}
+.hand{font-family:Caveat,cursive;font-weight:700;letter-spacing:0}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{font-size:18.5px;color:var(--soft)}.lead strong{color:var(--ink)}
+.blue{background:var(--klein);color:#fff}.blue .lead{color:#dfe4ff}.blue .lead strong{color:#fff}
+:root[data-mode=dark] .blue{background:#18237a}
+.mustard{background:var(--must);color:var(--navy)}
+:root[data-mode=dark] .mustard{background:#3a2d0c;color:var(--cream)}
+.surf{background:var(--surf)}
+#progress{position:fixed;top:0;left:0;height:5px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:repeating-linear-gradient(90deg,var(--klein) 0 18px,var(--must) 18px 36px,var(--pink) 36px 54px);z-index:30}
+/* en-tête */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:10px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:40px;height:40px;color:var(--klein-ink);transition:transform .5s var(--spring)}
+.brand:hover svg{transform:rotate(-10deg) scale(1.08)}
+.brand b{display:block;font-family:Outfit;font-size:15px;letter-spacing:.06em;line-height:1.05}
+.brand .hand{display:block;font-size:20px;line-height:1;color:var(--klein-ink)}
+.modes{display:inline-flex;padding:3px;border-radius:var(--r-p);background:var(--surf);border:1px solid var(--line);margin-right:auto}
+.modes button{width:36px;height:36px;border-radius:var(--r-p);border:0;background:none;color:var(--soft);display:grid;place-items:center;cursor:pointer;transition:background-color .25s,color .25s,transform .4s var(--spring)}
+.modes button svg{width:18px;height:18px}
+.modes button:hover{color:var(--ink);transform:rotate(-12deg)}
+.modes button[aria-pressed=true]{background:var(--klein);color:#fff}
+.links{display:flex;gap:2px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;gap:7px;padding:9px 11px;border-radius:var(--r-s);text-decoration:none;font-weight:700;font-size:14.5px;color:var(--soft);transition:background-color .2s,color .2s}
+.links a svg{width:18px;height:18px;color:var(--must-ink);transition:transform .4s var(--spring)}
+.links a:hover{background:var(--surf);color:var(--ink)}.links a:hover svg{transform:translateY(-2px) rotate(-10deg) scale(1.15)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:var(--r-p);font-weight:800;font-size:15.5px;text-decoration:none;border:2px solid currentColor;background:transparent;color:inherit;white-space:nowrap;cursor:pointer;font-family:inherit;transition:transform .35s var(--spring),box-shadow .3s,background-color .2s}
+.btn svg{width:19px;height:19px;flex:none;transition:transform .4s var(--spring)}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.btn:hover svg{transform:rotate(-12deg) scale(1.15)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn:hover::after{transform:translateX(120%)}
+.btn.dl{background:#107aca;border-color:#107aca;color:#fff}
+.btn.k{background:var(--klein);border-color:var(--klein);color:#fff}
+.btn.w{background:#fff;border-color:#fff;color:var(--navy)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+/* héros */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(28px,4vw,56px)}
+.scene{position:relative;aspect-ratio:1/1.02;border-radius:var(--r-l);overflow:hidden;background:var(--must)}
+:root[data-mode=dark] .scene{background:#5a4512}
+.stripes{position:absolute;right:0;top:0;bottom:0;width:38%;background:repeating-linear-gradient(90deg,var(--navy) 0 14px,var(--cream) 14px 30px)}
+.ring{position:absolute;width:62%;aspect-ratio:1;left:30%;top:14%;border-radius:50%;border:clamp(22px,3.4vw,44px) solid var(--ochre);animation:wob 14s ease-in-out infinite}
+@keyframes wob{0%,100%{border-radius:50%;transform:rotate(0)}50%{border-radius:46% 54% 50% 50%/52% 46% 54% 48%;transform:rotate(12deg)}}
+.blob{position:absolute;left:-6%;bottom:-8%;width:62%;color:var(--klein)}
+.arch{position:absolute;left:12%;top:20%;width:52%;height:72%;margin:0;border-radius:var(--r-p) var(--r-p) var(--r) var(--r);overflow:hidden;box-shadow:0 30px 50px -24px rgba(18,26,82,.7);border:6px solid var(--cream);cursor:zoom-in}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:46% 50%;transform:translate3d(0,var(--py,0px),0) scale(1.12);transition:transform .6s var(--ease)}
+.arch:hover img{transform:translate3d(0,var(--py,0px),0) scale(1.18)}
+.lantern{position:absolute;right:16%;top:-2%;width:22%;transform-origin:50% 0;animation:swing 5s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.leaf{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(9deg)}}
+.pin{position:absolute;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:var(--r-p);font-weight:800;font-size:14px;box-shadow:var(--shadow)}
+.pin svg{width:17px;height:17px}
+.pin.a{left:5%;top:6%;background:var(--cream);color:var(--navy)}
+.pin.b{right:5%;bottom:7%;background:var(--pink);color:#fff;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:var(--klein-ink);margin:0 0 14px}
+.kicker .hand{font-size:30px;line-height:1;color:var(--pink-ink)}
+.hero h1 span{display:block;color:var(--klein-ink);font-size:.6em;line-height:1.08;margin-top:8px}
+.hero .lead{margin-top:18px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fact{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:var(--r);background:var(--surf);border:1px solid var(--line);font-size:14.5px;line-height:1.35;transition:transform .35s var(--spring)}
+.fact:hover{transform:translateY(-3px) rotate(-1deg)}
+.fact b{font-size:15.5px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--pink);margin-right:6px}
+.dot.open{background:#1f9d5a;animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(31,157,90,.55)}80%,100%{box-shadow:0 0 0 10px rgba(31,157,90,0)}}
+.ics{margin-top:8px;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:var(--r-p);border:1.5px solid var(--klein-ink);background:var(--card);color:var(--klein-ink);font:800 13px/1 Figtree,sans-serif;cursor:pointer;transition:transform .3s var(--spring)}
+.ics svg{width:15px;height:15px}.ics:hover{transform:translateY(-2px)}
+/* horaires */
+.head2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:end;margin-bottom:30px}
+.head2 p{margin:0}
+.sched{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:170px minmax(0,1fr) 190px;gap:18px;align-items:center;padding:12px 18px;border-radius:var(--r);background:rgba(255,255,255,.08);transition:background-color .25s,transform .35s var(--spring)}
+.row:hover{background:rgba(255,255,255,.14);transform:translateX(6px)}
+.row.today{background:#fff;color:var(--navy)}
+.row h3{font-size:18px;display:flex;align-items:center;gap:8px}
+.row h3 em{font-style:normal;font-size:12px;font-weight:800;background:var(--pink);color:#fff;padding:3px 9px;border-radius:var(--r-p)}
+.track{position:relative;height:16px;border-radius:var(--r-p);background:rgba(255,255,255,.14)}
+.row.today .track{background:var(--klein-bg)}
+:root[data-mode=dark] .row.today{background:#f6f0e2}
+.slot{position:absolute;top:0;bottom:0;border-radius:var(--r-p);background:var(--must)}
+.now{position:absolute;top:-7px;bottom:-7px;width:4px;border-radius:var(--r-p);background:var(--pink);box-shadow:0 0 0 3px #fff}
+.times{font-weight:800;font-size:15.5px;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.row.off .times{opacity:.85}
+.scale{display:grid;grid-template-columns:170px minmax(0,1fr) 190px;gap:18px;padding:0 18px;font-size:13px;font-weight:700;color:#dfe4ff}
+#scale{position:relative;height:18px}#scale span{position:absolute;translate:-50% 0;white-space:nowrap}
+.dlband{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px 26px;align-items:center;margin-top:26px;padding:22px 26px;border-radius:var(--r-l);background:var(--card);color:var(--ink)}
+.dlband .ico{background:#e3f1fc;color:#0b5d9c}
+.dlband h3{font-size:24px;margin-bottom:4px}.dlband p{margin:0;color:var(--soft)}
+.ico{width:50px;height:50px;border-radius:var(--r-s);display:grid;place-items:center;flex:none;transition:transform .5s var(--spring)}
+.ico svg{width:24px;height:24px}
+.k-blue .ico{background:var(--klein-bg);color:var(--klein-ink)}.k-must .ico{background:var(--must-bg);color:var(--must-ink)}.k-pink .ico{background:var(--pink-bg);color:var(--pink-ink)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .4s var(--spring),box-shadow .35s,border-color .25s}
+.box:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.box:hover .ico{transform:rotate(-12deg) scale(1.1)}
+.box p{margin:0;color:var(--soft);font-size:15.5px}.box p strong{color:var(--ink)}
+.k-blue:hover{border-color:var(--klein)}.k-must:hover{border-color:var(--must)}.k-pink:hover{border-color:var(--pink)}
+/* cabinet + galerie */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:var(--r-p);background:var(--klein-bg);color:var(--klein-ink);font-weight:800;font-size:14px}
+.badge svg{width:16px;height:16px}
+.car{position:relative}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px}
+.strip::-webkit-scrollbar{display:none}
+.shot{flex:0 0 min(300px,72%);scroll-snap-align:start;margin:0;border-radius:var(--r);overflow:hidden;position:relative;aspect-ratio:3/4;cursor:zoom-in;background:var(--surf)}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.shot:hover img{transform:scale(1.06)}
+.shot figcaption{position:absolute;left:10px;right:10px;bottom:10px;padding:8px 12px;border-radius:var(--r-s);background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(8px);font-size:14px}
+.arrows{display:flex;gap:8px;margin-top:14px}
+.rnd{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .35s var(--spring),background-color .2s}
+.rnd svg{width:20px;height:20px}.rnd:hover{transform:scale(1.08);background:var(--surf)}
+/* soins */
+.care{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:stretch}
+.cards{display:grid;gap:14px}
+.soin{cursor:pointer;text-align:left;font:inherit;color:inherit}
+.soin .top{display:flex;align-items:center;gap:14px}
+.soin small{margin-left:auto;font-weight:800;font-size:12.5px;padding:5px 10px;border-radius:var(--r-p);background:var(--must-bg);color:var(--must-ink);white-space:nowrap}
+.soin[aria-pressed=true]{border-color:var(--klein);box-shadow:0 0 0 2px var(--klein) inset}
+.plate{position:relative;border-radius:var(--r-l);background:var(--cream);color:var(--navy);padding:22px;display:flex;flex-direction:column;box-shadow:var(--shadow);border:1px solid var(--line)}
+:root[data-mode=dark] .plate{background:#f3e8cc}
+.plate .ttl{display:flex;justify-content:space-between;align-items:baseline;font-family:Outfit;font-weight:800;letter-spacing:.08em;font-size:15px}
+.plate .ttl .hand{font-size:24px;letter-spacing:0;color:#b0306c}
+.plate svg{flex:1;width:100%;min-height:300px}
+.part{transition:opacity .4s,filter .4s}
+.lbl text{font:700 13px Figtree,sans-serif;fill:#121a52}
+.lbl line{stroke:#121a52;stroke-width:1.2}
+.lbl circle{fill:#121a52}
+.lbl g{transition:opacity .4s}
+.plate.focus .part,.plate.focus .lbl g{opacity:.28}
+.plate.f-email [data-p~=email],.plate.f-gencive [data-p~=gencive],.plate.f-couronne [data-p~=couronne]{opacity:1!important;filter:drop-shadow(0 0 8px rgba(217,74,140,.7))}
+.plate .cap{margin:10px 0 0;font-size:14.5px;color:#3b4486;min-height:3em}
+.plate .cap strong{color:#121a52}
+/* équipe */
+.team{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px}
+.doc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:0;padding:0;overflow:hidden}
+.doc figure{margin:0;position:relative;cursor:zoom-in;min-height:300px}
+.doc figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.doc .in{padding:26px;display:flex;flex-direction:column;gap:10px}
+.who{font-family:Outfit;font-weight:800;font-size:28px;line-height:1.05}
+.quote{font-size:15.5px;color:var(--soft);border-left:4px solid var(--must);padding-left:12px;margin:0}
+.tl{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;align-items:baseline;font-size:15px}
+.tl li span{font-weight:800;color:var(--pink-ink);font-variant-numeric:tabular-nums}
+.side{display:grid;gap:18px}
+.tlink{color:var(--klein-ink);font-weight:800}
+/* rendez-vous / accès */
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.ways .box{color:var(--ink)}
+.ways h3{display:flex;align-items:center;gap:12px}
+.note{margin-top:18px;padding:18px 22px;border-radius:var(--r);background:rgba(255,255,255,.55);font-size:16px}
+:root[data-mode=dark] .note{background:rgba(255,255,255,.07)}
+.note p{margin:0;max-width:none}
+.addr{font-family:Outfit;font-weight:800;font-size:clamp(28px,3vw,40px);line-height:1.1;margin:0 0 16px}
+.acc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.acc h3{display:flex;align-items:center;gap:12px}
+.cta{position:relative;overflow:hidden}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;position:relative}
+.cta h2{margin:0}.cta p{margin:8px 0 0}
+.cta .actions{margin:0}
+.cta .ringdeco{position:absolute;right:-60px;top:-80px;width:260px;aspect-ratio:1;border-radius:50%;border:34px solid var(--must);opacity:.35;animation:wob 16s ease-in-out infinite}
+.ulink{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.ulink:hover{background-size:100% 2px}
+.inline{color:var(--klein-ink);font-weight:800}
+/* mentions */
+.legal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.legal dl{margin:4px 0 0;display:grid;gap:2px;font-size:14.5px}
+.legal dt{font-weight:800;margin-top:8px;font-size:13.5px}
+.legal dd{margin:0;color:var(--soft)}
+footer{padding:30px max(5vw,16px) 110px;font-size:14.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+footer strong{color:var(--ink)}
+footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.tlc{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:var(--r-p);text-decoration:none;font-size:13.5px;line-height:1.2;white-space:nowrap;transition:border-color .25s,transform .25s var(--ease),background-color .25s}
+.tlc img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+.tlc b{color:var(--ink)}
+.tlc:hover{border-color:currentColor;transform:translateY(-2px);background:color-mix(in srgb,currentColor 7%,transparent)}
+/* flottants */
+#dl-float{position:fixed;left:max(16px,2vw);bottom:max(16px,2vw);z-index:16;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 22px 0 8px;border-radius:var(--r-p);background:#107aca;color:#fff;font-weight:800;font-size:15.5px;text-decoration:none;box-shadow:0 14px 30px -10px rgba(16,122,202,.65);animation:dlIn .8s var(--spring) .6s both;transition:transform .35s var(--spring)}
+#dl-float:hover{transform:translateY(-4px) scale(1.04)}
+#dl-float .b{width:40px;height:40px;border-radius:50%;background:#fff;color:#107aca;display:grid;place-items:center}
+#dl-float .b svg{width:20px;height:20px}
+#dl-float small{display:block;font-weight:600;font-size:12.5px;line-height:1.1}
+@keyframes dlIn{from{transform:translateY(40px) scale(.7);opacity:0}}
+#top-btn{position:fixed;right:max(16px,2vw);bottom:max(16px,2vw);z-index:16;width:56px;height:56px;border-radius:50%;border:0;background:var(--must);color:var(--navy);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;transform:translateY(18px) scale(.8);pointer-events:none;transition:opacity .3s,transform .45s var(--spring)}
+#top-btn svg{width:24px;height:24px}
+#top-btn.on{opacity:1;transform:none;pointer-events:auto}
+#top-btn:hover{transform:translateY(-5px) rotate(-8deg)}
+/* bande originale */
+.bo{position:fixed;right:max(16px,2vw);bottom:calc(max(16px,2vw) + 68px);z-index:16;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:var(--r-p);background:var(--navy);color:var(--cream);box-shadow:var(--shadow)}
+:root[data-mode=dark] .bo{background:#1b2266}
+.bo .txt{font-size:12.5px;line-height:1.15}.bo .txt b{display:block;font-size:13.5px}
+.bo-btns{display:flex;gap:6px;align-items:center}
+.pb{position:relative;width:42px;height:42px;border-radius:50%;border:0;background:var(--must);color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:transform .3s var(--spring)}
+.pb.sm{width:34px;height:34px;background:rgba(255,255,255,.14);color:var(--cream)}
+.pb:hover{transform:scale(1.08)}
+.pb svg{width:16px;height:16px}
+.pb .pa,.bo.joue .pb .pl{display:none}.bo.joue .pb .pa{display:block}
+#yt{position:absolute;inset:0;opacity:.01;border-radius:50%;overflow:hidden}
+#yt iframe{width:100%;height:100%;border:0}
+.bo.pret #yt{pointer-events:none}
+.bo.ok #yt{pointer-events:none}
+@media(max-width:600px){.bo .txt{display:none}}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:40;background:rgba(10,14,48,.94);display:none;align-items:center;justify-content:center;padding:60px 64px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:var(--r);box-shadow:0 30px 60px rgba(0,0,0,.5);animation:lbIn .35s var(--ease)}
+@keyframes lbIn{from{opacity:0;transform:scale(.96)}}
+.lb .rnd{position:absolute;border-color:#fff;color:#fff}
+.lb .rnd:hover{background:rgba(255,255,255,.12)}
+.lb .x{top:14px;right:14px}.lb .p{left:12px;top:50%;translate:0 -50%}.lb .n{right:12px;top:50%;translate:0 -50%}
+.lb .cnt{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:var(--cream);font-weight:700;font-size:14px}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .9s var(--spring)}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:1080px){.links a{padding:9px 7px;font-size:14px}}
+@media(max-width:980px){.links{order:3;width:100%;justify-content:space-between}.row,.scale{grid-template-columns:150px minmax(0,1fr) 150px;gap:12px}.legal-grid{grid-template-columns:minmax(0,1fr)}.team{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero,.two,.head2,.care{grid-template-columns:minmax(0,1fr)}.ways,.acc{grid-template-columns:minmax(0,1fr)}.hero-pic{order:2}}
+@media(max-width:700px){.links{display:none}.nav .btn.dl{display:none}.dlband{grid-template-columns:minmax(0,1fr)}.dlband .btn{width:100%}}
+@media(max-width:600px){.facts,.side{grid-template-columns:minmax(0,1fr)}.actions .btn{flex:1 1 100%}.row{grid-template-columns:minmax(0,1fr) auto;padding:12px 14px}.row .track{grid-column:1/-1;grid-row:2}.scale{display:none}.doc{grid-template-columns:minmax(0,1fr)}.doc figure{min-height:0;aspect-ratio:1}.hero-text{display:contents}.hero{display:flex;flex-direction:column;align-items:stretch}.hero-top{order:1}.hero-pic{order:2}.hero-text .actions{order:3;margin:0}.hero-text .facts{order:4}.lb{padding:56px 10px}#dl-float{left:16px;right:84px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 4c2-1.5 4-.8 6 0 2-.8 4-1.5 6 0 2 1.6 1.4 5.4 0 8-.8 1.4-1 4.4-1.6 6.6-.5 1.8-2 1.8-2.4 0l-1-4c-.3-1.2-1.7-1.2-2 0l-1 4c-.4 1.8-1.9 1.8-2.4 0C7 16.4 6.8 13.4 6 12c-1.4-2.6-2-6.4 0-8z"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.8 3.4-6 6.5-6s5.7 2.2 6.5 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14c3 0 5 1.8 5.6 5"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.8 5.4L19 10l-5.2 1.6L12 17l-1.8-5.4L5 10l5.2-1.6z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+  <symbol id="i-gum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10c3-2 5-2 6 0 1-2 5-2 6 0 1-2 3-2 6 0"/><path d="M7 10v5c0 3 2 3 2 0M17 10v5c0 3-2 3-2 0"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 8l4 3 4-6 4 6 4-3-1.5 10h-13z"/><path d="M6 21h12"/></symbol>
+  <symbol id="i-access" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><path d="M11 7v6h5l2 6"/><path d="M8 10a6 6 0 1 0 6.5 8.5"/></symbol>
+  <symbol id="i-park" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="4"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.2-7 8-7s7 2.5 8 7"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></symbol>
+  <symbol id="i-brace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12c3 2 6 3 9 3s6-1 9-3"/><rect x="5" y="10" width="3" height="3" rx="1"/><rect x="10.5" y="11.5" width="3" height="3" rx="1"/><rect x="16" y="10" width="3" height="3" rx="1"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></symbol>
+  <symbol id="logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M14 44C6 34 4 20 8 12c3-6 9-7 14-5 4 2 7 5 13 3"/><path d="M24 20c2-2 6-2 8 0" opacity=".55"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Cabinet dentaire Rue Lafayette, accueil"><svg><use href="#logo"/></svg><span><b>CABINET DENTAIRE</b><span class="hand">Rue Lafayette</span></span></a>
+    <div class="modes" role="group" aria-label="Apparence">
+      <button type="button" data-m="auto" aria-label="Apparence automatique (suit le système)" title="Automatique"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="3"/><path d="M8 21h8M12 17v4"/><path d="M12 7a3.5 3.5 0 0 0 0 7z" fill="currentColor"/></svg></button>
+      <button type="button" data-m="light" aria-label="Apparence claire" title="Clair"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button type="button" data-m="dark" aria-label="Apparence sombre" title="Sombre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+    </div>
+    <nav class="links" aria-label="Sections">
+      <a href="#cabinet"><svg><use href="#i-house"/></svg>Le cabinet</a>
+      <a href="#soins"><svg><use href="#i-tooth"/></svg>Soins</a>
+      <a href="#equipe"><svg><use href="#i-team"/></svg>Équipe</a>
+      <a href="#horaires"><svg><use href="#i-clock"/></svg>Horaires</a>
+      <a href="#acces"><svg><use href="#i-pin"/></svg>Accès</a>
+    </nav>
+    <a class="btn dl" href="https://www.doctolib.fr/dentiste/nancy/alice-vacelet-nancy" style="min-height:44px;padding:0 18px"><svg><use href="#i-doc"/></svg>Doctolib</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band" style="padding-top:0">
+  <div class="wrap hero">
+    <div class="hero-pic rv">
+      <div class="scene" id="scene">
+        <div class="stripes"></div>
+        <div class="ring"></div>
+        <svg class="blob" viewBox="0 0 300 260" aria-hidden="true"><path fill="currentColor" d="M20 120C30 50 100 10 160 40s70 30 100 20 40 60 20 110-90 90-160 80S10 190 20 120z"/></svg>
+        <figure class="arch" data-lb="0"><img src="salle-attente.jpg" data-px-img alt="La salle d'attente : mur moutarde, deux fauteuils bouclette et la planche anatomique « Les dents »" width="1200" height="900"></figure>
+        <svg class="lantern" viewBox="0 0 100 190" aria-hidden="true">
+          <path d="M50 0v40" stroke="#fbf3e2" stroke-width="2"/>
+          <ellipse cx="50" cy="96" rx="44" ry="56" fill="#fffdf6"/>
+          <path d="M14 70q36 10 72 0M8 96q42 12 84 0M14 122q36 10 72 0" stroke="#e7dcc0" stroke-width="2" fill="none"/>
+          <path d="M50 40c-4 30 6 70-6 120" stroke="#4f8a55" stroke-width="2" fill="none"/>
+          <g fill="#6fa86f"><ellipse class="leaf" cx="44" cy="62" rx="9" ry="7"/><ellipse class="leaf" cx="60" cy="84" rx="9" ry="7" style="animation-delay:-1s"/><ellipse class="leaf" cx="44" cy="108" rx="9" ry="7" style="animation-delay:-2s"/><ellipse class="leaf" cx="56" cy="132" rx="8" ry="6" style="animation-delay:-.5s"/><ellipse class="leaf" cx="44" cy="156" rx="7" ry="6" style="animation-delay:-1.6s"/></g>
+        </svg>
+        <span class="pin a"><svg><use href="#i-access"/></svg>Accessible PMR</span>
+        <span class="pin b"><svg><use href="#i-pin"/></svg>Centre de Toul</span>
+      </div>
+    </div>
+    <div class="hero-text">
+      <div class="hero-top rv">
+        <p class="kicker"><span class="hand">Rue Lafayette</span>Dentiste à Toul</p>
+        <h1>Dr Alice Vacelet <span>votre cabinet dentaire au centre de Toul</span></h1>
+        <p class="lead">Des <strong>soins complets pour toute la famille</strong> : <strong>hygiène bucco-dentaire</strong>, soins prophylactiques, <strong>prothèses</strong> et <strong>traitement parodontal</strong> non chirurgical, dans un environnement <strong>moderne et attentif</strong>.</p>
+      </div>
+      <div class="actions rv">
+        <a class="btn dl" href="https://www.doctolib.fr/dentiste/nancy/alice-vacelet-nancy"><svg><use href="#i-doc"/></svg>Réserver sur Doctolib</a>
+        <a class="btn" href="tel:+33383630050"><svg><use href="#i-phone"/></svg>03 83 63 00 50</a>
+      </div>
+      <div class="facts rv">
+        <div class="fact"><b>14 rue Lafayette</b>54200 Toul</div>
+        <div class="fact"><b>Parking Indigo</b>Place de la République</div>
+        <div class="fact"><b><span class="dot" id="dot"></span><span id="todayState">Horaires</span></b><span id="todayLine">Du lundi au samedi</span><button class="ics" id="ics" type="button"><svg><use href="#i-cal"/></svg>Me le rappeler</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band blue" id="horaires">
+  <div class="wrap">
+    <div class="head2 rv">
+      <h2 style="margin:0">Nos horaires</h2>
+      <p class="lead">Le cabinet est ouvert <strong>du lundi au samedi</strong>, <strong>de 8 h à 12 h</strong> et <strong>de 13 h à 18 h</strong>. Rendez-vous sur <strong>Doctolib</strong>, par <strong>e-mail</strong> ou par <strong>téléphone</strong>.</p>
+    </div>
+    <div class="scale" aria-hidden="true"><i></i><div id="scale"></div><i></i></div>
+    <div class="sched" id="sched"></div>
+    <div class="dlband rv">
+      <span class="ico"><svg><use href="#i-doc"/></svg></span>
+      <div><h3>Réservez en ligne sur <strong>Doctolib</strong></h3><p>Choisissez <strong>votre créneau</strong> en quelques clics, <strong>24 h/24</strong>, et recevez un <strong>rappel</strong> avant la consultation.</p></div>
+      <a class="btn dl" href="https://www.doctolib.fr/dentiste/nancy/alice-vacelet-nancy"><svg><use href="#i-cal"/></svg>Voir les disponibilités</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cabinet">
+  <div class="wrap two">
+    <div class="rv">
+      <h2>Le cabinet</h2>
+      <p class="lead">Le cabinet a été conçu dans un <strong>esprit moderne et apaisant</strong>. Chaque espace a été <strong>décoré avec soin</strong> pour offrir un <strong>cadre chaleureux et confortable</strong>. Les équipements répondent aux <strong>dernières normes d'hygiène et de sécurité</strong>, pour des soins dans les meilleures conditions.</p>
+      <p class="lead">L'équipe met l'accent sur l'<strong>écoute</strong>, la <strong>bienveillance</strong> et la <strong>précision des soins</strong>.</p>
+      <div class="badges"><span class="badge"><svg><use href="#i-access"/></svg>Accessible PMR</span><span class="badge"><svg><use href="#i-shield"/></svg>Normes d'hygiène</span><span class="badge"><svg><use href="#i-team"/></svg>Enfants et adultes</span></div>
+    </div>
+    <div class="car rv">
+      <div class="strip" id="strip" tabindex="0" aria-label="Photos du cabinet">
+        <figure class="shot" data-lb="1"><img src="accueil.jpg" alt="L'accueil, avec sa fresque ocre et ses rayures marine" width="720" height="960" loading="lazy"><figcaption><strong>L'accueil</strong> et sa fresque</figcaption></figure>
+        <figure class="shot" data-lb="2"><img src="attente.jpg" alt="Salle d'attente au mur moutarde et planche anatomique" width="720" height="960" loading="lazy"><figcaption><strong>La salle d'attente</strong></figcaption></figure>
+        <figure class="shot" data-lb="3"><img src="salle-de-soins.jpg" alt="Salle de soins avec fauteuil bleu marine" width="720" height="960" loading="lazy"><figcaption><strong>La salle de soins</strong></figcaption></figure>
+        <figure class="shot" data-lb="4"><img src="couloir.jpg" alt="Couloir bleu Klein menant aux salles de soins" width="720" height="960" loading="lazy"><figcaption><strong>Le couloir</strong> bleu Klein</figcaption></figure>
+        <figure class="shot" data-lb="5"><img src="radiologie.jpg" alt="Salle de radiologie avec appareil panoramique" width="720" height="960" loading="lazy"><figcaption><strong>La radiologie</strong></figcaption></figure>
+      </div>
+      <div class="arrows"><button class="rnd" type="button" id="prev" aria-label="Photo précédente"><svg><use href="#i-left"/></svg></button><button class="rnd" type="button" id="next" aria-label="Photo suivante"><svg><use href="#i-right"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band surf" id="soins">
+  <div class="wrap">
+    <div class="head2 rv">
+      <h2 style="margin:0">Types de soins</h2>
+      <p class="lead">Le cabinet propose l'<strong>ensemble des soins dentaires courants</strong> : <strong>prévention</strong>, soins conservateurs, <strong>prothèses</strong>, soins esthétiques et <strong>traitement des gencives</strong>, du <strong>plus jeune âge à l'adulte</strong>.</p>
+    </div>
+    <div class="care">
+      <div class="cards">
+        <button class="box soin k-must rv" type="button" data-f="email" aria-pressed="false"><span class="top"><span class="ico"><svg><use href="#i-sparkle"/></svg></span><h3>Blanchiment dentaire</h3><small>Sur devis</small></span><p>Le <strong>blanchiment</strong> éclaircit la teinte naturelle des dents et atténue les colorations liées au temps, à l'alimentation ou au tabac. Réalisé <strong>au cabinet, sous contrôle professionnel</strong>, il offre un résultat <strong>harmonieux et durable</strong>, dans le <strong>respect de l'émail</strong>.</p></button>
+        <button class="box soin k-pink rv" type="button" data-f="gencive" aria-pressed="false"><span class="top"><span class="ico"><svg><use href="#i-gum"/></svg></span><h3>Traitement parodontal</h3><small>Sur devis</small></span><p>Le <strong>traitement parodontal</strong> soigne les <strong>gencives</strong> et les tissus de soutien des dents. Il prévient ou traite la <strong>gingivite</strong> et la <strong>parodontite</strong>, pour préserver la <strong>stabilité des dents</strong> et le confort au quotidien.</p></button>
+        <button class="box soin k-blue rv" type="button" data-f="couronne" aria-pressed="false"><span class="top"><span class="ico"><svg><use href="#i-crown"/></svg></span><h3>Prothèses dentaires</h3><small>Sur devis</small></span><p>Les <strong>prothèses</strong> remplacent une ou plusieurs <strong>dents absentes</strong> pour restaurer la <strong>mastication</strong> et l'<strong>esthétique du sourire</strong>. <strong>Réalisées sur mesure</strong>, elles offrent confort, solidité et durabilité.</p></button>
+      </div>
+      <div class="plate rv" id="plate">
+        <div class="ttl"><span>LES DENTS</span><span class="hand">planche n° 1</span></div>
+        <svg viewBox="0 0 320 420" role="img" aria-labelledby="plt">
+          <title id="plt">Coupe d'une molaire : émail, dentine, pulpe, gencive, os et racines</title>
+          <defs>
+            <path id="T" d="M100 70C100 30 140 28 160 44C180 28 220 30 220 70C222 120 215 170 210 205L206 300C204 350 190 382 180 382C170 382 168 340 166 300L160 262L154 300C152 340 150 382 140 382C130 382 116 350 114 300L110 205C105 170 98 120 100 70Z"/>
+            <clipPath id="tc"><use href="#T"/></clipPath>
+            <clipPath id="crown"><rect x="0" y="0" width="320" height="206"/></clipPath>
+            <clipPath id="root"><rect x="0" y="206" width="320" height="220"/></clipPath>
+          </defs>
+          <g class="part" data-p="gencive"><path d="M40 258h240v150H40z" fill="#f2dfb6"/><path d="M60 300c10 6 20 2 26 12M246 330c-10 4-18 0-26 10M70 370c10-4 18 2 24-4" stroke="#d9be86" stroke-width="2" fill="none"/></g>
+          <g class="part" data-p="gencive"><path d="M40 205C70 196 95 198 110 214L113 268L40 268Z" fill="#ef8fb2"/><path d="M280 205C250 196 225 198 210 214L207 268L280 268Z" fill="#ef8fb2"/></g>
+          <g clip-path="url(#tc)">
+            <use href="#T" class="part" data-p="couronne" fill="#f6d68b"/>
+            <g clip-path="url(#crown)"><use href="#T" class="part" data-p="email couronne" fill="none" stroke="#fffaf0" stroke-width="30"/></g>
+            <g clip-path="url(#root)"><use href="#T" class="part" fill="none" stroke="#e7b96a" stroke-width="12"/></g>
+            <path class="part" d="M134 92C134 78 148 78 160 92C172 78 186 78 186 92L182 190L176 290C175 320 170 340 168 340L163 250L157 250L152 340C150 340 145 320 144 290L138 190Z" fill="#d94a8c" opacity=".85"/>
+          </g>
+          <use href="#T" fill="none" stroke="#121a52" stroke-width="2.4"/>
+          <g class="lbl">
+            <g data-p="email couronne"><line x1="112" y1="80" x2="20" y2="62"/><circle cx="112" cy="80" r="3"/><text x="16" y="56">émail</text></g>
+            <g data-p="couronne"><line x1="196" y1="120" x2="270" y2="96"/><circle cx="196" cy="120" r="3"/><text x="250" y="88">dentine</text></g>
+            <g><line x1="166" y1="160" x2="270" y2="150"/><circle cx="166" cy="160" r="3"/><text x="262" y="142">pulpe</text></g>
+            <g data-p="gencive"><line x1="70" y1="228" x2="20" y2="200"/><circle cx="70" cy="228" r="3"/><text x="10" y="192">gencive</text></g>
+            <g data-p="gencive"><line x1="250" y1="350" x2="290" y2="300"/><circle cx="250" cy="350" r="3"/><text x="292" y="292">os</text></g>
+            <g><line x1="117" y1="330" x2="40" y2="330" stroke-dasharray="3 3"/><circle cx="117" cy="330" r="3"/><text x="10" y="322">racine</text></g>
+          </g>
+        </svg>
+        <p class="cap" id="cap">Touchez un <strong>soin</strong> pour voir la <strong>partie de la dent</strong> qu'il concerne.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="equipe">
+  <div class="wrap">
+    <div class="head2 rv">
+      <h2 style="margin:0">L'équipe</h2>
+      <p class="lead"><strong>Le cabinet s'agrandit !</strong> Autour du <strong>Dr Alice Vacelet</strong>, une <strong>orthodontie</strong> sur place et des consultations avec un <strong>étudiant chirurgien-dentiste</strong>.</p>
+    </div>
+    <div class="team">
+      <article class="box doc k-blue rv">
+        <figure data-lb="6"><img src="dr-alice-vacelet.jpg" alt="Portrait du Dr Alice Vacelet, souriante" width="640" height="640" loading="lazy"></figure>
+        <div class="in">
+          <span class="who">Dr Alice Vacelet</span>
+          <p><strong>Chirurgien-dentiste</strong>, elle reçoit <strong>toute la famille</strong>.</p>
+          <p class="quote">« Une attention particulière à l'<strong>écoute</strong>, la <strong>bienveillance</strong> et la <strong>précision des soins</strong>. »</p>
+          <ul class="tl" aria-label="Formations">
+            <li><span>2024</span><div><strong>CES de prothèse</strong>, Université de Lorraine</div></li>
+            <li><span>2023</span><div><strong>CES de parodontie</strong>, Université de Lorraine</div></li>
+            <li><span>2021</span><div><strong>Diplôme de chirurgien-dentiste</strong></div></li>
+          </ul>
+        </div>
+      </article>
+      <div class="side">
+        <div class="box k-must rv">
+          <span class="ico"><svg><use href="#i-brace"/></svg></span>
+          <span class="who" style="font-size:24px">Dr David Dabek</span>
+          <p><strong>Chirurgien-dentiste, exercice limité à l'orthodontie</strong>. Consultations et traitements pour les <strong>enfants</strong>, les <strong>adolescents</strong> et les <strong>adultes</strong>.</p>
+          <p style="margin-top:auto">Rendez-vous sur <a class="tlink ulink" href="https://cabinet-dabek.fr/">cabinet-dabek.fr</a> ou sur <a class="tlink ulink" href="https://www.doctolib.fr/dentiste/toul/david-dabek">Doctolib</a>.</p>
+        </div>
+        <div class="box k-pink rv">
+          <span class="ico"><svg><use href="#i-cap"/></svg></span>
+          <span class="who" style="font-size:24px">Hugo Rosseman</span>
+          <p><strong>Étudiant chirurgien-dentiste</strong>, il consulte les <strong>vendredis</strong> et <strong>certains samedis</strong>.</p>
+          <p style="margin-top:auto">Rendez-vous uniquement sur <a class="tlink ulink" href="https://www.doctolib.fr/etudiant-chirurgien-dentiste/toul/hugo-rosseman/booking/motives?specialityId=13768&amp;telehealth=false&amp;placeId=practice-503092&amp;source=profile">Doctolib</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band mustard" id="rdv">
+  <div class="wrap">
+    <h2 class="rv">Prendre rendez-vous</h2>
+    <p class="lead rv" style="color:inherit">Les rendez-vous se prennent <strong>de préférence</strong> par l'un de ces trois moyens.</p>
+    <div class="ways">
+      <div class="box k-blue rv"><h3><span class="ico"><svg><use href="#i-doc"/></svg></span>Doctolib</h3><p>Directement <strong>en ligne</strong>, à toute heure.</p><a class="btn dl" style="margin-top:auto" href="https://www.doctolib.fr/dentiste/nancy/alice-vacelet-nancy"><svg><use href="#i-cal"/></svg>Réserver</a></div>
+      <div class="box k-pink rv"><h3><span class="ico"><svg><use href="#i-mail"/></svg></span>E-mail</h3><p>Écrivez à <strong>vacelet.dentaire@icloud.com</strong></p><a class="btn" style="margin-top:auto" href="mailto:vacelet.dentaire@icloud.com"><svg><use href="#i-mail"/></svg>Écrire</a></div>
+      <div class="box k-must rv"><h3><span class="ico"><svg><use href="#i-phone"/></svg></span>Téléphone</h3><p>Appelez le <strong style="white-space:nowrap">03 83 63 00 50</strong></p><a class="btn" style="margin-top:auto" href="tel:+33383630050"><svg><use href="#i-phone"/></svg>Appeler</a></div>
+    </div>
+    <div class="note rv"><p><svg width="20" height="20" style="display:inline;vertical-align:-4px;margin-right:6px"><use href="#i-msg"/></svg>N'hésitez pas à <strong>laisser un message</strong> avec vos <strong>nom, prénom et numéro de téléphone</strong> (ou tout autre moyen de contact) : nous vous rappellerons <strong>dans les meilleurs délais</strong>.</p></div>
+  </div>
+</section>
+
+<section class="band" id="acces">
+  <div class="wrap">
+    <div class="two rv" style="align-items:end">
+      <div><h2>Venir au cabinet</h2><p class="addr">14 rue Lafayette<br>54200 Toul</p></div>
+      <div>
+        <p class="lead">En plein <strong>centre de Toul</strong>, le cabinet est <strong>accessible aux personnes à mobilité réduite</strong>.</p>
+        <a class="btn k" href="https://www.google.com/maps/search/?api=1&amp;query=14+rue+Lafayette+54200+Toul"><svg><use href="#i-pin"/></svg>Itinéraire Google Maps</a>
+      </div>
+    </div>
+    <div class="acc">
+      <div class="box k-blue rv"><h3><span class="ico"><svg><use href="#i-park"/></svg></span>Parking public</h3><p><strong>Parking Indigo</strong>, place de la République, Toul</p></div>
+      <div class="box k-pink rv"><h3><span class="ico"><svg><use href="#i-access"/></svg></span>Accessibilité</h3><p>Cabinet <strong>accessible aux personnes à mobilité réduite</strong></p></div>
+      <div class="box k-must rv"><h3><span class="ico"><svg><use href="#i-clock"/></svg></span>Ouverture</h3><p><strong>Lundi au samedi</strong>, 8 h – 12 h et 13 h – 18 h</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band blue cta">
+  <div class="ringdeco" aria-hidden="true"></div>
+  <div class="wrap rv">
+    <div><h2>À bientôt rue Lafayette</h2><p>Des soins <strong>attentifs et personnalisés</strong>, alliant <strong>confort</strong>, <strong>modernité</strong> et <strong>hygiène</strong>. Votre sourire est notre <strong>priorité</strong>.</p></div>
+    <div class="actions">
+      <a class="btn w" href="https://www.doctolib.fr/dentiste/nancy/alice-vacelet-nancy"><svg><use href="#i-doc"/></svg>Réserver sur Doctolib</a>
+      <a class="btn" href="tel:+33383630050"><svg><use href="#i-phone"/></svg>03 83 63 00 50</a>
+    </div>
+  </div>
+</section>
+
+<section class="band surf legal" id="mentions">
+  <div class="wrap">
+    <h2 class="rv">Mentions légales</h2>
+    <div class="legal-grid">
+      <div class="box k-blue rv"><span class="ico"><svg><use href="#i-user"/></svg></span><h3>Éditeur du site</h3>
+        <dl><dt>Responsable</dt><dd>Cabinet du <strong>Dr Alice Vacelet</strong>, chirurgien-dentiste</dd><dt>Adresse</dt><dd>14 rue Lafayette, 54200 Toul</dd><dt>Téléphone</dt><dd><span style="white-space:nowrap">03 83 63 00 50</span></dd><dt>E-mail</dt><dd><a class="inline ulink" href="mailto:vacelet.dentaire@icloud.com">vacelet.dentaire@icloud.com</a></dd><dt>Ordre</dt><dd>Inscrite au tableau de l'<strong>Ordre des chirurgiens-dentistes</strong></dd><dt>Règles</dt><dd>Code de déontologie des chirurgiens-dentistes (Code de la santé publique)</dd><dt>Publication</dt><dd>Directrice de la publication : <strong>Dr Alice Vacelet</strong></dd></dl></div>
+      <div class="box k-must rv"><span class="ico"><svg><use href="#i-shield"/></svg></span><h3>Conception et hébergement</h3>
+        <dl><dt>Conception</dt><dd>Site réalisé par <a class="inline ulink" href="https://titelive.me">Titelive</a></dd><dt>Hébergeur</dt><dd><strong>IONOS SARL</strong>, 7 place de la Gare, BP 70109, 57201 Sarreguemines Cedex</dd><dt>Contenus</dt><dd>Textes et photographies <strong>protégés par le droit d'auteur</strong> : toute reproduction sans autorisation est interdite.</dd><dt>Publicité</dt><dd>Ce site ne contient <strong>aucune publicité</strong> et ne constitue pas un démarchage.</dd><dt>Droit</dt><dd><strong>Droit français</strong> ; tribunaux français compétents après tentative de règlement amiable.</dd></dl></div>
+      <div class="box k-pink rv"><span class="ico"><svg><use href="#i-clip"/></svg></span><h3>Confidentialité</h3>
+        <dl><dt>Données</dt><dd>Ce site <strong>ne collecte aucune donnée</strong> : les rendez-vous se prennent sur Doctolib, par e-mail ou par téléphone.</dd><dt>Cookies</dt><dd><strong>Aucun cookie</strong> de mesure d'audience. Le choix d'apparence reste dans votre navigateur. La bande originale ne se charge qu'en mode sans cookies.</dd><dt>Vos droits</dt><dd>Accès, rectification, suppression (RGPD) : <a class="inline ulink" href="mailto:vacelet.dentaire@icloud.com">vacelet.dentaire@icloud.com</a>. Réclamation auprès de la <a class="inline ulink" href="https://www.cnil.fr">CNIL</a>.</dd><dt>Médiation</dt><dd>Recours gratuit possible à un <strong>médiateur de la consommation</strong>.</dd></dl></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><strong>Cabinet dentaire Dr Alice Vacelet</strong>, 14 rue Lafayette, 54200 Toul. Tél. <span style="white-space:nowrap">03 83 63 00 50</span></span>
+    <nav aria-label="Informations légales">
+      <a class="ulink" href="#mentions"><strong>Mentions légales</strong></a>
+      <a class="ulink" href="https://www.ordre-chirurgiens-dentistes.fr/annuaire">Annuaire de l'Ordre</a>
+      <a class="tlc" href="https://titelive.me" target="_blank" rel="noopener" title="titelive.me"><span>Créé par</span><img src="titelive.jpg" alt="" width="22" height="22" loading="lazy"><b>Titelive</b></a>
+    </nav>
+  </div>
+</footer>
+
+<a id="dl-float" href="https://www.doctolib.fr/dentiste/nancy/alice-vacelet-nancy" aria-label="Prendre rendez-vous sur Doctolib"><span class="b"><svg><use href="#i-doc"/></svg></span><span><small>Prendre rendez-vous</small>sur Doctolib</span></a>
+
+<div class="bo" id="bo">
+  <span class="txt"><small>Bande originale</small><b id="bo-t">Salle d'attente</b></span>
+  <div class="bo-btns"><button class="pb" type="button" id="pb" aria-label="Lecture" title="Lecture"><svg class="pl"><use href="#i-play"/></svg><svg class="pa"><use href="#i-pause"/></svg><span id="yt"></span></button></div>
+</div>
+
+<button id="top-btn" type="button" aria-label="Retour en haut de la page" title="Retour en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <img id="lb-img" alt="">
+  <button class="rnd x" type="button" id="lb-x" aria-label="Fermer (Échap)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="rnd p" type="button" id="lb-p" aria-label="Photo précédente"><svg><use href="#i-left"/></svg></button>
+  <button class="rnd n" type="button" id="lb-n" aria-label="Photo suivante"><svg><use href="#i-right"/></svg></button>
+  <div class="cnt" id="lb-c"></div>
+</div>
+
+<script>
+{
+  const root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const syncMode=()=>{root.dataset.mode=root.dataset.theme||(mq.matches?'dark':'light')};
+  syncMode();mq.addEventListener('change',syncMode);
+  const themeObs=new MutationObserver(syncMode);themeObs.observe(root,{attributes:true,attributeFilter:['data-theme']});
+  const modeBtns=[...document.querySelectorAll('.modes button')];
+  const paintModes=()=>{const cur=root.dataset.theme||'auto';modeBtns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===cur?'true':'false'))};
+  modeBtns.forEach(b=>b.addEventListener('click',()=>{const m=b.dataset.m;if(m==='auto')delete root.dataset.theme;else root.dataset.theme=m;try{localStorage.setItem('vacelet-theme',m)}catch(e){}paintModes()}));
+  paintModes();
+
+  // Horaires
+  const S=[['8 h','12 h'],['13 h','18 h']],R=[[480,720],[780,1080]];
+  const days=['Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche'].map((n,i)=>i<6?{n,s:S,r:R}:{n,s:[],r:[]});
+  const H0=7*60,H1=19*60,pct=m=>((m-H0)/(H1-H0)*100).toFixed(2)+'%';
+  const now=new Date(),idx=(now.getDay()+6)%7,mins=now.getHours()*60+now.getMinutes();
+  document.getElementById('scale').innerHTML=[8,12,13,18].map(h=>'<span style="left:'+pct(h*60)+'">'+h+' h</span>').join('');
+  document.getElementById('sched').innerHTML=days.map((d,i)=>{
+    const bars=d.r.map(r=>'<i class="slot" style="left:'+pct(r[0])+';width:calc('+pct(r[1])+' - '+pct(r[0])+')"></i>').join('');
+    const mark=(i===idx&&mins>H0&&mins<H1)?'<i class="now" style="left:'+pct(mins)+'" title="Maintenant"></i>':'';
+    const times=d.s.length?d.s.map(x=>x[0]+' – '+x[1]).join(' · '):'Fermé';
+    return '<div class="row rv'+(d.s.length?'':' off')+(i===idx?' today':'')+'"><h3>'+d.n+(i===idx?'<em>aujourd’hui</em>':'')+'</h3><div class="track">'+bars+mark+'</div><span class="times">'+times+'</span></div>';
+  }).join('');
+  const t=days[idx],cur=t.r.findIndex(r=>mins>=r[0]&&mins<r[1]);
+  let next='';
+  if(cur<0){const later=t.r.findIndex(r=>mins<r[0]);if(later>=0)next='Réouverture à '+t.s[later][0];else for(let j=1;j<=7;j++){const d=days[(idx+j)%7];if(d.s.length){next='Réouverture '+(j===1?'demain':d.n.toLowerCase())+' à '+d.s[0][0];break}}}
+  document.getElementById('todayState').textContent=cur>=0?'Ouvert':'Fermé';
+  document.getElementById('todayLine').textContent=cur>=0?'Jusqu’à '+t.s[cur][1]:next;
+  if(cur>=0)document.getElementById('dot').classList.add('open');
+
+  // Rappel .ics
+  const pad=n=>String(n).padStart(2,'0');
+  const nextOpen=()=>{for(let j=0;j<8;j++){const d=new Date(now);d.setDate(now.getDate()+j);const day=days[(d.getDay()+6)%7];for(const r of day.r){if(j>0||r[0]>mins){d.setHours(Math.floor(r[0]/60),r[0]%60,0,0);return d}}}return null};
+  const no=nextOpen(),icsBtn=document.getElementById('ics');
+  if(no)icsBtn.title='Ajouter à mon agenda : prochaine ouverture le '+no.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})+' à '+no.getHours()+' h';
+  icsBtn.addEventListener('click',()=>{
+    if(!no)return;
+    const f=d=>d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'T'+pad(d.getHours())+pad(d.getMinutes())+'00';
+    const end=new Date(no.getTime()+30*60000),st=new Date();
+    const stamp=st.getUTCFullYear()+pad(st.getUTCMonth()+1)+pad(st.getUTCDate())+'T'+pad(st.getUTCHours())+pad(st.getUTCMinutes())+pad(st.getUTCSeconds())+'Z';
+    const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Cabinet Dr Alice Vacelet//FR','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VTIMEZONE','TZID:Europe/Paris','BEGIN:DAYLIGHT','TZOFFSETFROM:+0100','TZOFFSETTO:+0200','TZNAME:CEST','DTSTART:19700329T020000','RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU','END:DAYLIGHT','BEGIN:STANDARD','TZOFFSETFROM:+0200','TZOFFSETTO:+0100','TZNAME:CET','DTSTART:19701025T030000','RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU','END:STANDARD','END:VTIMEZONE',
+      'BEGIN:VEVENT','UID:'+f(no)+'-vacelet@titelive.me','DTSTAMP:'+stamp,'DTSTART;TZID=Europe/Paris:'+f(no),'DTEND;TZID=Europe/Paris:'+f(end),'SUMMARY:Appeler le cabinet dentaire Dr Alice Vacelet','LOCATION:14 rue Lafayette\\, 54200 Toul','DESCRIPTION:Le cabinet ouvre. Tél. 03 83 63 00 50\\nRendez-vous en ligne : https://www.doctolib.fr/dentiste/nancy/alice-vacelet-nancy','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Le cabinet Vacelet ouvre','TRIGGER:PT0M','END:VALARM','END:VEVENT','END:VCALENDAR'];
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar;charset=utf-8'}));a.download='rappel-cabinet-vacelet.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
+  });
+
+  // Planche anatomique
+  const plate=document.getElementById('plate'),cap=document.getElementById('cap'),soins=[...document.querySelectorAll('.soin')];
+  const caps={email:'Le <strong>blanchiment</strong> agit sur l’<strong>émail</strong>, la couche brillante qui protège la dent.',gencive:'Le <strong>traitement parodontal</strong> soigne la <strong>gencive</strong> et l’<strong>os</strong> qui tiennent la dent.',couronne:'La <strong>prothèse</strong> reconstitue la <strong>couronne</strong> : la partie visible de la dent.'};
+  const capDef=cap.innerHTML;
+  const focus=f=>{plate.className='plate'+(f?' focus f-'+f:'');cap.innerHTML=f?caps[f]:capDef;soins.forEach(s=>s.setAttribute('aria-pressed',s.dataset.f===f?'true':'false'))};
+  soins.forEach(s=>{s.addEventListener('click',()=>focus(s.getAttribute('aria-pressed')==='true'?'':s.dataset.f));s.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches)focus(s.dataset.f)})});
+  document.querySelector('.cards').addEventListener('mouseleave',()=>{if(matchMedia('(hover:hover)').matches)focus('')});
+
+  // Carrousel
+  const strip=document.getElementById('strip'),shots=[...strip.children];
+  const go=dir=>{const w=shots[0].getBoundingClientRect().width+14;strip.scrollBy({left:dir*w,behavior:reduce.matches?'auto':'smooth'})};
+  document.getElementById('prev').addEventListener('click',()=>go(-1));
+  document.getElementById('next').addEventListener('click',()=>go(1));
+  strip.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+
+  // Lightbox
+  const lbItems=[...document.querySelectorAll('[data-lb]')].sort((a,b)=>a.dataset.lb-b.dataset.lb).map(f=>f.querySelector('img'));
+  const lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbC=document.getElementById('lb-c');
+  let li=0,lastFocus=null;
+  const showLb=i=>{li=(i+lbItems.length)%lbItems.length;const im=lbItems[li];lbImg.src=im.currentSrc||im.src;lbImg.alt=im.alt;lbC.textContent=(li+1)+' / '+lbItems.length+' · '+im.alt};
+  const openLb=i=>{lastFocus=document.activeElement;showLb(i);lb.classList.add('on');document.getElementById('lb-x').focus()};
+  const closeLb=()=>{lb.classList.remove('on');if(lastFocus)lastFocus.focus()};
+  lbItems.forEach((im,i)=>{const f=im.closest('[data-lb]');f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Agrandir : '+im.alt);f.addEventListener('click',()=>openLb(i));f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(i)}})});
+  document.getElementById('lb-x').addEventListener('click',closeLb);
+  document.getElementById('lb-p').addEventListener('click',()=>showLb(li-1));
+  document.getElementById('lb-n').addEventListener('click',()=>showLb(li+1));
+  lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+  addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')showLb(li-1);if(e.key==='ArrowRight')showLb(li+1)});
+  let sx=null;
+  lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)showLb(li+(dx<0?1:-1));sx=null});
+
+  // Bande originale : lecteur invisible chargé d'avance sous le bouton
+  const VIDEO='WZJyxQjdib0',bo=document.getElementById('bo'),pb=document.getElementById('pb');
+  let player=null,playing=false;
+  const setPlay=p=>{playing=p;bo.classList.toggle('joue',p);pb.setAttribute('aria-label',p?'Pause':'Lecture');pb.title=pb.getAttribute('aria-label')};
+  const mk=()=>{player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:VIDEO,width:42,height:42,playerVars:{enablejsapi:1,loop:1,playlist:VIDEO,playsinline:1,controls:0,rel:0,modestbranding:1},events:{
+    onReady:e=>{e.target.setVolume(45);const d=e.target.getVideoData&&e.target.getVideoData();if(d&&d.title)document.getElementById('bo-t').textContent=d.title},
+    onStateChange:e=>{const p=e.data===YT.PlayerState.PLAYING||e.data===YT.PlayerState.BUFFERING;if(p)bo.classList.add('ok');setPlay(p)}}})};
+  window.onYouTubeIframeAPIReady=mk;
+  const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>bo.classList.add('pret');document.head.appendChild(sc);
+  pb.addEventListener('click',()=>{if(!player||!player.playVideo)return;if(playing)player.pauseVideo();else player.playVideo()});
+
+  // Parallaxe douce
+  if(!reduce.matches){
+    const pxImg=[...document.querySelectorAll('[data-px-img]')];let tick=false;
+    const runPx=()=>{tick=false;const vh=innerHeight;pxImg.forEach(im=>{const b=im.parentElement.getBoundingClientRect();if(b.bottom<0||b.top>vh)return;im.style.setProperty('--py',Math.max(-24,Math.min(24,(b.top+b.height/2-vh/2)*-.08)).toFixed(1)+'px')})};
+    addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(runPx)}},{passive:true});runPx();
+  }
+
+  const bar=document.getElementById('progress'),topBtn=document.getElementById('top-btn');
+  const onScroll=()=>{const max=root.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';topBtn.classList.toggle('on',scrollY>600)};
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+  topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:reduce.matches?'auto':'smooth'}));
+
+  const items=document.querySelectorAll('.rv'),show=el=>el.classList.add('in');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+    items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+  }else items.forEach(show);
+  requestAnimationFrame(()=>items.forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)show(el)}));
+}
+</script>
+</body>
+</html>
