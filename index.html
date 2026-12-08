@@ -115,10 +115,11 @@ p{margin:0 0 1em;max-width:64ch}
 .fact{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:var(--r);background:var(--surf);border:1px solid var(--line);font-size:14.5px;line-height:1.35;transition:transform .35s var(--spring)}
 .fact:hover{transform:translateY(-3px) rotate(-1deg)}
 .fact b{font-size:15.5px}
+.fact .ics{margin-top:auto}.fact>span:not(.ics){margin-bottom:10px}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--pink);margin-right:6px}
 .dot.open{background:#1f9d5a;animation:ping 2s infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(31,157,90,.55)}80%,100%{box-shadow:0 0 0 10px rgba(31,157,90,0)}}
-.ics{margin-top:8px;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:var(--r-p);border:1.5px solid var(--klein-ink);background:var(--card);color:var(--klein-ink);font:800 13px/1 Figtree,sans-serif;cursor:pointer;transition:transform .3s var(--spring)}
+.ics{margin-top:auto;align-self:flex-start;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:var(--r-p);border:1.5px solid var(--klein-ink);background:var(--card);color:var(--klein-ink);font:800 13px/1 Figtree,sans-serif;cursor:pointer;transition:transform .3s var(--spring)}
 .ics svg{width:15px;height:15px}.ics:hover{transform:translateY(-2px)}
 /* horaires */
 .head2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:end;margin-bottom:30px}
@@ -354,8 +355,8 @@ footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
         <a class="btn" href="tel:+33383630050"><svg><use href="#i-phone"/></svg>03 83 63 00 50</a>
       </div>
       <div class="facts rv">
-        <div class="fact"><b>14 rue Lafayette</b>54200 Toul</div>
-        <div class="fact"><b>Parking Indigo</b>Place de la République</div>
+        <div class="fact"><b>14 rue Lafayette</b><span>54200 Toul</span><a class="ics" href="https://www.google.com/maps/search/?api=1&amp;query=14+rue+Lafayette+54200+Toul"><svg><use href="#i-pin"/></svg>Itinéraire</a></div>
+        <div class="fact"><b>Parking Indigo</b><span>Place de la République</span><a class="ics" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Indigo+Place+de+la+R%C3%A9publique+Toul"><svg><use href="#i-park"/></svg>Y aller</a></div>
         <div class="fact"><b><span class="dot" id="dot"></span><span id="todayState">Horaires</span></b><span id="todayLine">Du lundi au samedi</span><button class="ics" id="ics" type="button"><svg><use href="#i-cal"/></svg>Me le rappeler</button></div>
       </div>
     </div>
@@ -416,27 +417,27 @@ footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
         <svg viewBox="0 0 320 420" role="img" aria-labelledby="plt">
           <title id="plt">Coupe d'une molaire : émail, dentine, pulpe, gencive, os et racines</title>
           <defs>
-            <path id="T" d="M100 70C100 30 140 28 160 44C180 28 220 30 220 70C222 120 215 170 210 205L206 300C204 350 190 382 180 382C170 382 168 340 166 300L160 262L154 300C152 340 150 382 140 382C130 382 116 350 114 300L110 205C105 170 98 120 100 70Z"/>
+            <path id="T" d="M100 200C86 178 70 140 74 104C78 72 104 58 124 66C136 54 150 56 160 66C170 56 184 54 196 66C216 58 242 72 246 104C250 140 234 178 220 200C218 250 214 310 202 356C196 378 178 380 176 360C174 320 172 286 164 262C162 256 158 256 156 262C148 286 146 320 144 360C142 380 124 378 118 356C106 310 102 250 100 200Z"/>
             <clipPath id="tc"><use href="#T"/></clipPath>
             <clipPath id="crown"><rect x="0" y="0" width="320" height="206"/></clipPath>
             <clipPath id="root"><rect x="0" y="206" width="320" height="220"/></clipPath>
           </defs>
-          <g class="part" data-p="gencive"><path d="M40 258h240v150H40z" fill="#f2dfb6"/><path d="M60 300c10 6 20 2 26 12M246 330c-10 4-18 0-26 10M70 370c10-4 18 2 24-4" stroke="#d9be86" stroke-width="2" fill="none"/></g>
-          <g class="part" data-p="gencive"><path d="M40 205C70 196 95 198 110 214L113 268L40 268Z" fill="#ef8fb2"/><path d="M280 205C250 196 225 198 210 214L207 268L280 268Z" fill="#ef8fb2"/></g>
+          <g class="part" data-p="gencive"><path d="M40 256h240v150H40z" fill="#f2dfb6"/><path d="M60 300c10 6 20 2 26 12M246 330c-10 4-18 0-26 10M70 370c10-4 18 2 24-4" stroke="#d9be86" stroke-width="2" fill="none"/></g>
+          <g class="part" data-p="gencive"><path d="M40 210C66 198 88 196 102 212L105 266L40 266Z" fill="#ef8fb2"/><path d="M280 210C254 198 232 196 218 212L215 266L280 266Z" fill="#ef8fb2"/></g>
           <g clip-path="url(#tc)">
             <use href="#T" class="part" data-p="couronne" fill="#f6d68b"/>
             <g clip-path="url(#crown)"><use href="#T" class="part" data-p="email couronne" fill="none" stroke="#fffaf0" stroke-width="30"/></g>
             <g clip-path="url(#root)"><use href="#T" class="part" fill="none" stroke="#e7b96a" stroke-width="12"/></g>
-            <path class="part" d="M134 92C134 78 148 78 160 92C172 78 186 78 186 92L182 190L176 290C175 320 170 340 168 340L163 250L157 250L152 340C150 340 145 320 144 290L138 190Z" fill="#d94a8c" opacity=".85"/>
+            <path class="part" d="M126 110C126 92 142 92 150 104C154 98 166 98 170 104C178 92 194 92 194 110L190 196C188 240 196 300 192 344C190 352 186 352 185 344C182 300 176 262 166 248L154 248C144 262 138 300 135 344C134 352 130 352 128 344C124 300 132 240 130 196Z" fill="#d94a8c" opacity=".85"/>
           </g>
           <use href="#T" fill="none" stroke="#121a52" stroke-width="2.4"/>
           <g class="lbl">
-            <g data-p="email couronne"><line x1="112" y1="80" x2="20" y2="62"/><circle cx="112" cy="80" r="3"/><text x="16" y="56">émail</text></g>
-            <g data-p="couronne"><line x1="196" y1="120" x2="270" y2="96"/><circle cx="196" cy="120" r="3"/><text x="250" y="88">dentine</text></g>
-            <g><line x1="166" y1="160" x2="270" y2="150"/><circle cx="166" cy="160" r="3"/><text x="262" y="142">pulpe</text></g>
-            <g data-p="gencive"><line x1="70" y1="228" x2="20" y2="200"/><circle cx="70" cy="228" r="3"/><text x="10" y="192">gencive</text></g>
+            <g data-p="email couronne"><line x1="80" y1="112" x2="20" y2="62"/><circle cx="80" cy="112" r="3"/><text x="16" y="56">émail</text></g>
+            <g data-p="couronne"><line x1="214" y1="150" x2="270" y2="96"/><circle cx="214" cy="150" r="3"/><text x="250" y="88">dentine</text></g>
+            <g><line x1="160" y1="170" x2="270" y2="150"/><circle cx="160" cy="170" r="3"/><text x="262" y="142">pulpe</text></g>
+            <g data-p="gencive"><line x1="68" y1="232" x2="20" y2="200"/><circle cx="68" cy="232" r="3"/><text x="10" y="192">gencive</text></g>
             <g data-p="gencive"><line x1="250" y1="350" x2="290" y2="300"/><circle cx="250" cy="350" r="3"/><text x="292" y="292">os</text></g>
-            <g><line x1="117" y1="330" x2="40" y2="330" stroke-dasharray="3 3"/><circle cx="117" cy="330" r="3"/><text x="10" y="322">racine</text></g>
+            <g><line x1="111" y1="330" x2="40" y2="330" stroke-dasharray="3 3"/><circle cx="111" cy="330" r="3"/><text x="10" y="322">racine</text></g>
           </g>
         </svg>
         <p class="cap" id="cap">Touchez un <strong>soin</strong> pour voir la <strong>partie de la dent</strong> qu'il concerne.</p>
